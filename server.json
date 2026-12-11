@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/nhs-ods-uk",
+  "title": "Nhs Ods Uk",
+  "description": "NHS Organisation Data Service pack. Codes, names, roles and addresses of NHS organisations in…",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/nhs-ods-uk",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-nhs-ods-uk",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/nhs-ods-uk/mcp"
+    }
+  ]
+}

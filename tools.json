@@ -1,0 +1,48 @@
+[
+  {
+    "name": "ods_organisations",
+    "description": "List NHS organisations in England from the Organisation Data Service by name, role or postcode, with ODS code, status, primary role and postcode. Source: NHS England Organisation Data Service.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Part of the organisation name, e.g. \"royal free\"."
+        },
+        "role": {
+          "type": "string",
+          "description": "Primary role id, e.g. \"RO197\" (NHS Trust); see primary_role_id in results."
+        },
+        "postcode": {
+          "type": "string",
+          "description": "Postcode or outward part, e.g. \"NW3\"."
+        },
+        "active_only": {
+          "type": "boolean",
+          "description": "Only active organisations (default true)."
+        },
+        "limit": {
+          "type": "number",
+          "description": "Max organisations (default 20, max 100)."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "ods_organisation",
+    "description": "Full ODS record of one NHS organisation by ODS code: name, status, address, roles with dates, and successor or predecessor links. Source: NHS England Organisation Data Service.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "ods_code": {
+          "type": "string",
+          "description": "ODS code, e.g. \"RAL\" (Royal Free London NHS Foundation Trust) or \"697H0\"."
+        }
+      },
+      "required": [
+        "ods_code"
+      ]
+    }
+  }
+]
